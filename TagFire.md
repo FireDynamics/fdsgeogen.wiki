@@ -35,6 +35,7 @@ in case of `spread_square_box`, which produces a ~t^2 HRR with a spread over the
 | `delta` | implicit | grid spacing |
 | `hrr` and `alpha` | required | heat release rate and parabolic prefactor (~alpha*t^2 ) of the fire |
 | `from_file` | required | read in heat release rate curve from csv file |
+| `hrr_factor` | optional | multiplier for the hrr curve |
 
 
 ### description
